@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free offline discovery-call kit for freelancers: timed agenda, live notes, red flags, qualification scoring and follow-up emails — no sign-up, no backend, nothing leaves your browser.">
+  <title>Freelance Discovery Call Kit — Run Better First Calls With Clients</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>📞 Freelance Discovery Call Kit</h1>
+    <p>Run a first call with a new client like a pro — prep, live timer, notes, qualification score and the follow-up email, all in one place. Free, offline, no account.</p>
+  </header>
+
+  <nav class="top-nav" aria-label="Main navigation">
+    <button type="button" class="nav-btn active" data-view="dashboard">Dashboard</button>
+    <button type="button" class="nav-btn" data-view="prep">+ New call</button>
+    <button type="button" class="nav-btn" data-view="calls">Calls</button>
+  </nav>
+
+  <main id="view" aria-live="polite"></main>
+
+  <p id="toast" class="toast" role="status" hidden></p>
+  <input type="file" id="import-file" accept="application/json,.json" hidden aria-hidden="true">
+
+  <!-- Print-only recap: filled in by js/app.js when printing. -->
+  <div id="print-area" aria-hidden="true"></div>
+
+  <footer>
+    <p>Freelance Discovery Call Kit — free, offline, no sign-up. Your calls are stored only in this browser (localStorage). Nothing is uploaded anywhere.</p>
+  </footer>
+
+  <script src="js/callkit.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

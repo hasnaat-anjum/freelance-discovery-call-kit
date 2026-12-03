@@ -1,0 +1,73 @@
+{
+  "id": "call-demo-bluepeak",
+  "clientName": "Sara Malik",
+  "company": "Bluepeak Fitness Studio",
+  "contact": "Sara Malik",
+  "contactEmail": "sara@bluepeakfitness.example",
+  "serviceType": "Web Design & Development",
+  "date": "2026-12-04",
+  "time": "11:00",
+  "durationMinutes": 30,
+  "needs": "A new website that turns visitors into trial-class bookings.",
+  "budgetHint": "Rs. 60,000–80,000",
+  "budgetHintMinor": 70000,
+  "currency": "PKR",
+  "source": "Instagram DM",
+  "status": "held",
+  "agenda": [
+    {
+      "id": "section-1",
+      "title": "Welcome & plan",
+      "minutes": 3
+    },
+    {
+      "id": "section-2",
+      "title": "Their business",
+      "minutes": 6
+    },
+    {
+      "id": "section-3",
+      "title": "Problem & impact",
+      "minutes": 9
+    },
+    {
+      "id": "section-4",
+      "title": "Decision & timing",
+      "minutes": 6
+    },
+    {
+      "id": "section-5",
+      "title": "Close & next step",
+      "minutes": 6
+    }
+  ],
+  "questions": [
+    "What does your current website (or lack of one) cost you right now?",
+    "What should a visitor do first when they land on your site?",
+    "Who is your ideal customer, and what do they need to believe before they buy?",
+    "How will you measure whether the new website worked (calls, sales, sign-ups)?",
+    "What is your deadline, and what happens if we miss it?",
+    "Do you already have a logo, brand colours, photos and written content?"
+  ],
+  "checklist": {
+    "confirm-time": true,
+    "open-website": true,
+    "price-range": true,
+    "test-tech": true,
+    "notes-open": true
+  },
+  "notes": {
+    "problem": "Our old website is slow and nobody can find the class timetable, so people message us on Instagram instead of booking.",
+    "impact": "We lose about 10 trial bookings a week, roughly Rs. 25,000 a month in lost trials.",
+    "budget": "Rs. 60,000 to Rs. 80,000 for the website, ready to pay 50% upfront.",
+    "timeline": "We want it live in 3 weeks, before the January fitness rush.",
+    "decisionMaker": "I decide — I am the owner and founder of the studio.",
+    "alternatives": "Talked to one agency last month, but they quoted Rs. 200,000 and a 2-month wait."
+  },
+  "redFlags": {},
+  "scores": {},
+  "nextStep": "Send the proposal with homepage mock-up by Friday.",
+  "followUpDate": "2026-12-05",
+  "proposalValueMinor": 75000,
+  "createdAt": "2026-12-03"
+}
